@@ -1,0 +1,16 @@
+[
+  {
+    "id": 2,
+    "description": "comprar cachaça",
+    "status": "TODO",
+    "createdAt": "2025-11-04T15:06:11.328470700",
+    "updatedAt": "2025-11-04T15:09:48.013679"
+  },
+  {
+    "id": 2,
+    "description": "comprar cachaça",
+    "status": "TODO",
+    "createdAt": "2025-11-04T15:09:41.086117900",
+    "updatedAt": "2025-11-04T15:09:48.013679"
+  }
+]
