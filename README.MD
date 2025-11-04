@@ -35,13 +35,13 @@ java -cp bin Main <command> [arguments]
 
 ### Add a new task
 ```bash
-java -cp bin Main add "Buy cotton swabs"
+java -cp bin Main add "Buy icecream"
 # Output: Task added successfully (ID: 1)
 ```
 
 ### Update or delete tasks
 ```bash
-java -cp bin Main update 1 "Buy cotton swabs and snacks"
+java -cp bin Main update 1 "Buy icecream and chocolates"
 java -cp bin Main delete 1
 ```
 
